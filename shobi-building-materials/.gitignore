@@ -1,7 +1,13 @@
 node_modules/
 .next/
+.open-next/
+.wrangler/
+.cloudflare/
+.vinext/
+dist/
 .env
 .env.*
 !.env.example
+.dev.vars*
 .DS_Store
 *.log
